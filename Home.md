@@ -18,7 +18,7 @@ Responsible for managing your personal information and querying the appointments
 
 3. **Patient**: 
 \
-****Responsible for managing your personal information and creating, canceling, or querying its appointments. The patient can also search for available doctors by specialty on a specific date.
+Responsible for managing your personal information and creating, canceling, or querying its appointments. The patient can also search for available doctors by specialty on a specific date.
 
 ### User Stories
 1. **Medical specialties management**.
