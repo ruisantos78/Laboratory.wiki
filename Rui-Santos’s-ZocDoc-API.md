@@ -1,5 +1,3 @@
-# Rui Santos’s ZocDoc API
-
 ## Introduction
 This document outlines the functional requirements for Rui Santos’s ZocDoc API. These requirements have been identified based on the  “Backend Test” document and an analysis of the project scope.
 
