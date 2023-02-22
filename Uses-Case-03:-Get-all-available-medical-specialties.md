@@ -14,4 +14,4 @@ Main Flow:
 2. The application returns a list describing all medical specialties in alphabetic order.
 
 Alternative Flow:
-> 2a. The application cannot find any medical specialty, and the system returns a not found code.
+> 2a. The medical specialties can not be found, and the system displays a message.
