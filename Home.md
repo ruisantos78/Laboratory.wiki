@@ -23,7 +23,18 @@ Responsible for managing your personal information and creating, canceling, or q
 ### User Stories
 1. **Medical specialties management**.
 \
-As an administrator, I want to be able to add or remove medical specialties.
+As an administrator, I want to be able to add medical specialties.
+
+Acceptence Conditions:
+- The medical specialties should be available in the system
+- A log should be written when failing to add medical specialties
+
+\
+As an administrator, I want to be able to remove medical specialties.
+
+Acceptence Conditions:
+- The specialties should be removed from the system
+- A log should be written when fail to remove medical specialties
 
 2. **Doctor’s information management**.
 \
