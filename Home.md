@@ -38,6 +38,9 @@ Rui Santos’s Laboratory is a service that allows patients to schedule medical 
 #### Doctor’s office hours management.
 
 1. **As a doctor, I want to be able to define and manage my work hours.**
+   - The doctor should be able to set their weekly schedule with specific hours for each day of the week.
+   - The doctor should be able to modify their weekly schedule by changing the office hours.
+   - It should not be possible to establish office hours for a doctor who is not registered.
 
 #### Doctor’s appointments report.
 
