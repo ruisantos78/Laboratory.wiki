@@ -29,25 +29,36 @@ Rui Santos’s Laboratory is a service that allows patients to schedule medical 
    - A log should be written when failing to remove medical specialties.
 
 #### Doctor’s information management.
-- As a doctor, I want to register and update my personal information such as contact numbers and email.
+
+1. **As a doctor, I want to register and update my personal information such as contact numbers and email.**
+   - The doctor should be able to create a new record with your personal information.
+   - The doctor should not be able to create a record with invalid or missing information.
+
 
 #### Doctor’s office hours management.
-- As a doctor, I want to be able to define and manage my work hours.
+
+1. **As a doctor, I want to be able to define and manage my work hours.**
 
 #### Doctor’s appointments report.
-- As a doctor, I want to be able to query all my appointments for a given date, with the patient's information allocated to each appointment.
+
+1. **As a doctor, I want to be able to query all my appointments for a given date, with the patient's information allocated to each appointment.**
 
 #### Patient information management.
-- As a patient, I want to register and update my personal information such as contact numbers and email.
+
+1. **As a patient, I want to register and update my personal information such as contact numbers and email.**
 
 #### Patient’s appointment report.
-- As a patient, I want to be able to query all my appointments with the doctor’s information and contacts.
+
+1. **As a patient, I want to be able to query all my appointments with the doctor’s information and contacts.**
 
 #### Search availability of doctors by specialty.
-- As a patient, I want to search all available doctors with a specific medical specialty and free agenda on a given date.
+
+1. **As a patient, I want to search all available doctors with a specific medical specialty and free agenda on a given date.**
 
 #### Create appointments.
-- As a patient, I want to be able to create an appointment with a doctor given a free date and time, with the doctor's identification such as a medical license number.
+
+1. **As a patient, I want to be able to create an appointment with a doctor given a free date and time, with the doctor's identification such as a medical license number.**
 
 #### Cancel appointments.
-- As a patient, I want to be able to cancel an appointment.
+
+1. **As a patient, I want to be able to cancel an appointment.**
