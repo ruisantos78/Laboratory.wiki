@@ -47,7 +47,8 @@ Rui Santos’s Laboratory is a service that allows patients to schedule medical 
 
 1. **As a doctor, I want to be able to query all my appointments for a given date, with the patient's information allocated to each appointment.**
    - The doctor should be able to query all of his appointments for a given date.
-   - An empty list should be returned when the doctor is not registred.
+   - An empty list should be returned when the doctor is not registered.
+   - An empty list should be returned when the doctor has no appointments for the given date.
    - A log should be written when an unhandled exception occurs.
 
 #### Patient information management.
