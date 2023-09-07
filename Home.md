@@ -33,7 +33,7 @@ Rui Santos’s Laboratory is a service that allows patients to schedule medical 
 1. **As a doctor, I want to register and update my personal information such as contact numbers and email.**
    - The doctor should be able to create a new record with your personal information.
    - The doctor should not be able to create a record with invalid or missing information.
-
+   - A log should be written when an unhandled exception occurs.
 
 #### Doctor’s office hours management.
 
@@ -41,10 +41,14 @@ Rui Santos’s Laboratory is a service that allows patients to schedule medical 
    - The doctor should be able to set their weekly schedule with specific hours for each day of the week.
    - The doctor should be able to modify their weekly schedule by changing the office hours.
    - It should not be possible to establish office hours for a doctor who is not registered.
+   - A log should be written when an unhandled exception occurs.
 
 #### Doctor’s appointments report.
 
 1. **As a doctor, I want to be able to query all my appointments for a given date, with the patient's information allocated to each appointment.**
+   - The doctor should be able to query all of his appointments for a given date.
+   - An empty list should be returned when the doctor is not registred.
+   - A log should be written when an unhandled exception occurs.
 
 #### Patient information management.
 
